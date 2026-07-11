@@ -198,9 +198,6 @@ Rendering telemetry dashboard... done.
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=davncntcode&theme=chartreuse_dark" height="180" alt="GitHub stats" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=davncntcode&theme=chartreuse_dark" height="180" alt="Top languages" />
-
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=davncntcode&theme=chartreuse-dark&hide_border=true&background=0d1117&ring=00FF41&fire=00FF41&currStreakLabel=00FF41" alt="Streak stats" />
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=davncntcode&bg_color=0d1117&color=00FF41&line=00FF41&point=39d353&area=true&hide_border=true&custom_title=vincent%40dev%3A~%24%20contribution%20--graph" alt="Contribution graph" />
